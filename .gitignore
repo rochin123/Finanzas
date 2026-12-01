@@ -1,0 +1,44 @@
+# Entornos virtuales
+venv/
+.venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Caché del proyecto y del modelo
+.cache/
+data/raw/*.json
+data/raw/*.tmp
+data/processed/*.tmp
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Herramientas del sistema / temporales
+tmp_pip/
+.pipshim/
+.tmp/
+.tmp2/
+tmp_pytest*/
+.pytest_tmp/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
