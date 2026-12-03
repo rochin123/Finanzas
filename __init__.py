@@ -1,12 +1,3 @@
-"""Paquete con la lógica de negocio del monitor de sentimiento."""
+"""Paquete de configuración del proyecto."""
 
-__all__ = [
-    "news_collector",
-    "sentiment_analyzer",
-    "market_data",
-    "data_processor",
-    "economic_analysis",
-    "historical_news",
-    "visualizations",
-    "pipeline",
-]
+from config import settings  # noqa: F401  (reexporta la configuración)
